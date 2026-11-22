@@ -1,5 +1,5 @@
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd("uwsm-app -- alacritty"), { description = "Terminal" })
-hl.bind("SUPER + SHIFT + RETURN", hl.dsp.exec_cmd("uwsm-app -- chromium"), { description = "Browser" })
+hl.bind("SUPER + SHIFT + RETURN", hl.dsp.exec_cmd("uwsm-app -- firefox"), { description = "Browser" })
 hl.bind("SUPER + SHIFT + F", hl.dsp.exec_cmd("uwsm-app -- dolphin --new-window"), { description = "File manager" })
 hl.bind("SUPER + SPACE", hl.dsp.exec_cmd("uwsm-app -- hyprlauncher"), { description = "Launcher" })
 hl.bind("SUPER + SHIFT + A", hl.dsp.exec_cmd("pavucontrol"), { description = "Audio" })

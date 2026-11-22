@@ -22,6 +22,10 @@ hl.config({
 	animations = {
 		enabled = true,
 	},
+	render = {
+		-- don't switch the monitor to HDR when an app goes fullscreen
+		cm_auto_hdr = 0,
+	},
 	-- https://wiki.hyprland.org/Configuring/Variables/#misc
 	misc = {
 		force_default_wallpaper = 0,

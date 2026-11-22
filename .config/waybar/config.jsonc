@@ -59,7 +59,6 @@
 "custom/reso-stats": {
     "exec": "~/.config/waybar/scripts/reso-stats.sh",
     "return-type": "json",
-    // 15 minutes
     "interval": 3,
   },
   "network": {

@@ -1,9 +1,14 @@
 return {
-  "ellisonleao/gruvbox.nvim",
+  {
+    "craftzdog/solarized-osaka.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = { transparent = false },
+  },
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "gruvbox",
+      colorscheme = "solarized-osaka",
     },
   },
 }
